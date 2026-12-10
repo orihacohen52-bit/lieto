@@ -3379,11 +3379,12 @@ html[lang=he] .lng-l{font-family:'Heebo',sans-serif;letter-spacing:.04em}
 }
 @media (max-width:350px){.i-t{font-size:.64rem;letter-spacing:.14em}.i-btn.main .i-t{font-size:.7rem}.i-k{letter-spacing:.24em}}
 @media (prefers-reduced-motion:reduce){.i-langs,.i-brand{animation:none}.intro{transition:none}}
+@media (max-width:760px),(pointer:coarse) and (max-height:500px){.intro{display:none!important}}
 html.intro-on,html.intro-on body{overflow:hidden}
 html.i18n-wait body .intro{visibility:visible}
 </style>
 <div class="intro" id="intro" data-noi18n role="dialog" aria-modal="true" aria-label="LIETO · Choose language · בחירת שפה · Scegli la lingua">
-  <video id="introVid" autoplay muted loop playsinline preload="auto" poster="/_blob/509123f8cede78a09ce8d9c034ac87ba" aria-hidden="true"><source src="/_blob/4c0cfb5c4cad72170eed6d18aeafc5a5" type="video/mp4"></video>
+  <video id="introVid" muted loop playsinline preload="none" data-poster="/_blob/509123f8cede78a09ce8d9c034ac87ba" data-src="/_blob/4c0cfb5c4cad72170eed6d18aeafc5a5" aria-hidden="true"></video>
   <div class="i-veil"></div>
   <div class="i-langs">
     <button class="i-btn" type="button" data-ilang="it" lang="it"><span class="i-k">Italia</span><span class="i-t">Shop Uomo</span></button>
@@ -4972,8 +4973,10 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>document.documentElement.cla
 (function(){
 var intro=document.getElementById('intro'),vid=document.getElementById('introVid'),H=document.documentElement;
 if(!intro)return;
+/* phones: no entry screen, straight to the store */
+if(window.matchMedia&&matchMedia('(max-width:760px),(pointer:coarse) and (max-height:500px)').matches){intro.remove();return}
 H.classList.add('intro-on');
-if(vid){try{var p=vid.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+if(vid){vid.poster=vid.dataset.poster;vid.src=vid.dataset.src;try{var p=vid.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
 intro.addEventListener('click',function(e){
   var b=e.target.closest&&e.target.closest('[data-ilang]');if(!b)return;
   var l=b.getAttribute('data-ilang');
