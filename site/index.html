@@ -3343,17 +3343,20 @@ html[lang=he] .lng-l{font-family:'Heebo',sans-serif;letter-spacing:.04em}
 .intro[hidden]{display:none}
 .intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .i-veil{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 80% at 50% 50%,rgba(6,8,12,0) 40%,rgba(6,8,12,.38) 100%),linear-gradient(180deg,rgba(6,8,12,.28) 0%,rgba(6,8,12,0) 22%,rgba(6,8,12,0) 52%,rgba(6,8,12,.62) 100%)}
-.i-langs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:clamp(10px,1.6vw,22px);animation:iRise 1.4s .3s both cubic-bezier(.2,.7,.2,1)}
-.i-btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-width:200px;height:58px;padding:0 26px;border:1px solid rgba(255,255,255,.62);border-radius:0;background:rgba(10,12,17,.34);-webkit-backdrop-filter:blur(12px) saturate(120%);backdrop-filter:blur(12px) saturate(120%);color:#fff;font:400 .8rem/1 'Jost','Heebo',system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;cursor:pointer;transition:background .35s,color .35s,border-color .35s,transform .35s}
-.i-btn:hover{background:rgba(255,255,255,.16);border-color:#fff}
-.i-btn:active{transform:scale(.98)}
-.i-btn:focus-visible{outline:1px solid #fff;outline-offset:4px}
-.i-btn.main{min-width:236px;height:66px;background:rgba(250,250,252,.94);color:#0d0f14;border-color:#fff;font-weight:500;font-size:.84rem}
-.i-btn.main:hover{background:#fff}
-.i-btn .he{font-family:'Heebo',system-ui,sans-serif;letter-spacing:.06em;text-transform:none;font-size:.98rem;font-weight:400}
-.i-flag{width:22px;height:22px;border-radius:50%;overflow:hidden;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.75),0 1px 4px rgba(0,0,0,.35);display:block}
-.i-flag svg{width:100%;height:100%;display:block}
-.i-btn.main .i-flag{box-shadow:0 0 0 1px rgba(13,15,20,.25)}
+.i-langs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:stretch;padding:22px 8px;background:linear-gradient(180deg,rgba(14,14,16,.62),rgba(8,8,10,.72));-webkit-backdrop-filter:blur(16px) saturate(110%);backdrop-filter:blur(16px) saturate(110%);border:1px solid rgba(214,210,202,.42);outline:1px solid rgba(214,210,202,.16);outline-offset:6px;box-shadow:0 30px 80px -30px rgba(0,0,0,.6);animation:iRise 1.6s .3s both cubic-bezier(.2,.7,.2,1)}
+.i-btn{appearance:none;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;padding:8px clamp(30px,3.4vw,54px);border:0;background:none;color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.i-btn+.i-btn::before{content:"";position:absolute;left:0;top:8%;bottom:8%;width:1px;background:linear-gradient(180deg,rgba(214,210,202,0),rgba(214,210,202,.55),rgba(214,210,202,0))}
+.i-k{font:300 .54rem/1 'Jost',system-ui,sans-serif;letter-spacing:.52em;padding-left:.52em;text-transform:uppercase;color:#b3afa7;transition:color .4s}
+.i-t{position:relative;font:500 1.02rem/1.2 'Bodoni Moda','Frank Ruhl Libre',Georgia,serif;letter-spacing:.3em;padding-left:.3em;text-transform:uppercase;white-space:nowrap;padding-bottom:11px;background:linear-gradient(180deg,#ffffff 0%,#e7e4de 45%,#b4b0a8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.i-t::after{content:"";position:absolute;left:50%;bottom:0;width:100%;height:1px;background:linear-gradient(90deg,rgba(214,210,202,0),#d6d2ca,rgba(214,210,202,0));transform:translateX(-50%) scaleX(0);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.i-btn:hover .i-t::after,.i-btn:focus-visible .i-t::after{transform:translateX(-50%) scaleX(1)}
+.i-btn:hover .i-k{color:#d6d2ca}
+.i-btn:focus-visible{outline:0}
+.i-btn.main .i-t{font-size:1.16rem}
+.i-btn.main .i-t::after{transform:translateX(-50%) scaleX(.5)}
+.i-btn.main:hover .i-t::after{transform:translateX(-50%) scaleX(1)}
+.i-t.he{font-family:'Frank Ruhl Libre',Georgia,serif;font-weight:400;font-size:1.18rem;letter-spacing:.1em;padding-left:0;text-transform:none}
+.i-k.he{font-family:'Heebo',system-ui,sans-serif;font-weight:300;letter-spacing:.34em;padding-left:0}
 .i-brand{position:absolute;left:50%;bottom:max(34px,calc(env(safe-area-inset-bottom,0px) + 26px));transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;pointer-events:none;animation:iFade 2s .6s both ease}
 .i-logo{width:clamp(170px,19vw,290px);height:auto;display:block;filter:drop-shadow(0 2px 14px rgba(0,0,0,.35))}
 .i-rule{display:flex;align-items:center;gap:14px;font:400 .6rem/1 'Jost',system-ui,sans-serif;letter-spacing:.5em;padding-left:.48em;text-transform:uppercase;color:rgba(255,255,255,.86);white-space:nowrap}
@@ -3362,16 +3365,17 @@ html[lang=he] .lng-l{font-family:'Heebo',sans-serif;letter-spacing:.04em}
 @keyframes iRise{from{opacity:0;transform:translate(-50%,calc(-50% + 18px))}to{opacity:1;transform:translate(-50%,-50%)}}
 @keyframes iFade{from{opacity:0}to{opacity:1}}
 @media (max-width:720px){
-  .i-langs{gap:8px;width:calc(100% - 32px);max-width:420px}
-  .i-btn{flex:1;min-width:0;flex-direction:column;gap:10px;height:96px;padding:0 6px;font-size:.7rem;letter-spacing:.22em}
-  .i-btn.main{min-width:0;height:108px;font-size:.74rem}
-  .i-btn .he{font-size:.9rem;letter-spacing:.04em}
-  .i-flag{width:24px;height:24px}
+  .i-langs{width:calc(100% - 44px);max-width:440px;padding:20px 2px;outline-offset:5px}
+  .i-btn{flex:1;min-width:0;padding:6px 2px;gap:11px}
+  .i-k{font-size:.46rem;letter-spacing:.36em;padding-left:.36em}
+  .i-t{font-size:.72rem;letter-spacing:.2em;padding-left:.2em;padding-bottom:9px}
+  .i-btn.main .i-t{font-size:.8rem}
+  .i-t.he{font-size:.92rem;letter-spacing:.06em}
   .i-logo{width:150px}
   .i-rule{font-size:.54rem}
   .i-rule::before,.i-rule::after{width:26px}
 }
-@media (max-width:340px){.i-btn{font-size:.7rem;letter-spacing:.12em}}
+@media (max-width:350px){.i-t{font-size:.64rem;letter-spacing:.14em}.i-btn.main .i-t{font-size:.7rem}.i-k{letter-spacing:.24em}}
 @media (prefers-reduced-motion:reduce){.i-langs,.i-brand{animation:none}.intro{transition:none}}
 html.intro-on,html.intro-on body{overflow:hidden}
 html.i18n-wait body .intro{visibility:visible}
@@ -3380,9 +3384,9 @@ html.i18n-wait body .intro{visibility:visible}
   <video id="introVid" autoplay muted loop playsinline preload="auto" poster="/_blob/509123f8cede78a09ce8d9c034ac87ba" aria-hidden="true"><source src="/_blob/4c0cfb5c4cad72170eed6d18aeafc5a5" type="video/mp4"></video>
   <div class="i-veil"></div>
   <div class="i-langs">
-    <button class="i-btn" type="button" data-ilang="it" lang="it"><span class="i-flag" aria-hidden="true"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ce2b37"/></svg></span><span>Shop Uomo</span></button>
-    <button class="i-btn main" type="button" data-ilang="en" lang="en"><span class="i-flag" aria-hidden="true"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><clipPath id="ukc"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg></span><span>Shop Men</span></button>
-    <button class="i-btn" type="button" data-ilang="he" lang="he" dir="rtl"><span class="i-flag" aria-hidden="true"><svg viewBox="0 0 220 160" preserveAspectRatio="xMidYMid slice"><rect width="220" height="160" fill="#fff"/><rect y="15" width="220" height="25" fill="#0038b8"/><rect y="120" width="220" height="25" fill="#0038b8"/><path d="M110 50l25.98 45h-51.96zM110 110l-25.98-45h51.96z" fill="none" stroke="#0038b8" stroke-width="5.5"/></svg></span><span class="he">חנות גברים</span></button>
+    <button class="i-btn" type="button" data-ilang="it" lang="it"><span class="i-k">Italia</span><span class="i-t">Shop Uomo</span></button>
+    <button class="i-btn main" type="button" data-ilang="en" lang="en"><span class="i-k">International</span><span class="i-t">Shop Men</span></button>
+    <button class="i-btn" type="button" data-ilang="he" lang="he" dir="rtl"><span class="i-k he">ישראל</span><span class="i-t he">חנות גברים</span></button>
   </div>
   <div class="i-brand" aria-hidden="true">
     <svg class="i-logo" viewBox="15 -745 4166 775" role="img"><defs><linearGradient id="iSilver" gradientUnits="userSpaceOnUse" x1="15" x2="4181" y1="0" y2="0"><stop offset="0" stop-color="#cfd3da"/><stop offset=".35" stop-color="#ffffff"/><stop offset=".5" stop-color="#aab0ba"/><stop offset=".65" stop-color="#ffffff"/><stop offset="1" stop-color="#c3c8d0"/><animateTransform attributeName="gradientTransform" type="translate" values="-1800 0;1800 0;-1800 0" dur="7s" repeatCount="indefinite"/></linearGradient></defs><g fill="url(#iSilver)" transform="scale(1,-1)"><path transform="translate(0.0,0)" d="M35 0V45H55Q75 45 92.0 50.0Q109 55 119.5 70.0Q130 85 130 113V600Q130 630 119.5 644.5Q109 659 92.0 664.0Q75 669 53 669H35V714H341V669H323Q301 669 284.0 664.5Q267 660 257.0 646.0Q247 632 247 604V53H441Q469 53 487.0 65.5Q505 78 514.0 98.5Q523 119 527 142L539 217H592L585 0Z"/><path transform="translate(932.0,0)" d="M35 0V45H55Q75 45 92.0 50.0Q109 55 119.5 70.0Q130 85 130 113V600Q130 630 119.5 644.5Q109 659 92.0 664.0Q75 669 55 669H35V714H341V669H322Q301 669 284.0 664.0Q267 659 257.0 644.5Q247 630 247 600V113Q247 85 257.0 70.0Q267 55 284.5 50.0Q302 45 322 45H341V0Z"/><path transform="translate(1608.0,0)" d="M35 0V45H54Q75 45 92.0 50.0Q109 55 119.5 69.0Q130 83 130 109V600Q130 631 119.5 645.0Q109 659 92.0 664.0Q75 669 54 669H35V714H554L558 536H501L496 581Q494 603 485.0 621.0Q476 639 458.5 650.0Q441 661 412 661H246V399H487V347H246V53H437Q468 53 486.5 64.0Q505 75 515.0 93.0Q525 111 528 133L535 178H592L585 0Z"/><path transform="translate(2539.0,0)" d="M150 0V45H174Q195 45 213.0 49.5Q231 54 242.0 68.5Q253 83 253 112V661H161Q117 661 100.0 638.0Q83 615 79 582L73 534H17L22 714H602L607 534H551L545 582Q541 615 524.0 638.0Q507 661 462 661H370V115Q370 85 380.5 70.0Q391 55 409.0 50.0Q427 45 449 45H473V0Z"/><path transform="translate(3463.0,0)" d="M377 -10Q269 -10 197.5 36.0Q126 82 91.0 165.0Q56 248 56 359Q56 470 91.0 552.0Q126 634 198.0 679.5Q270 725 378 725Q481 725 552.5 679.5Q624 634 661.0 551.5Q698 469 698 358Q698 247 661.0 164.5Q624 82 552.5 36.0Q481 -10 377 -10ZM377 47Q449 47 491.5 84.0Q534 121 552.5 190.5Q571 260 571 358Q571 456 552.5 525.5Q534 595 491.5 631.5Q449 668 378 668Q271 668 227.0 587.0Q183 506 183 358Q183 260 202.0 190.5Q221 121 264.0 84.0Q307 47 377 47Z"/></g></svg>
